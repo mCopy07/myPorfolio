@@ -40,10 +40,10 @@
         </div>
         
         <ul class="navlist">
-            <li><a href="#home">HOME</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#skills">SKILLS</a></li>
-            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#home"onclick="home()">HOME</a></li>
+            <li><a href="#about"onclick="About()">ABOUT</a></li>
+            <li><a href="#skills" onclick="skills()">SKILLS</a></li>
+            <li><a href="#projects" onclick="MyProjects()">PROJECTS</a></li>
         </ul>
 
         <div id="menu-icon">
@@ -150,7 +150,7 @@
         </div>
     </section> -->
     
-    <section>
+    <section id="skills">
         <div class="mySkills">
             <h1>
                 My Skills
@@ -253,7 +253,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="MyProjects">
         <div class="myPortfolio">
             <h1>
                 My Projects
@@ -326,6 +326,31 @@
             closeIcon.style.display = 'none';
         }
     };
+
+    function skills(){
+        document.getElementById("skills").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
+    function MyProjects(){
+        document.getElementById("MyProjects").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
+    function About(){
+        document.getElementById("About").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
+    function home(){
+        document.getElementById("home").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
 </script>
 
 </html>
