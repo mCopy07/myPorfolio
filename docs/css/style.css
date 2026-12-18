@@ -70,10 +70,8 @@ header{
     z-index: 1000;
 }
 .logo{
-    margin: 10px;
-    color: #001C30;
-    text-decoration: none;
-    font-size: 20px;
+    width: 50px;
+    height: auto;
 }
 .navlist{
     display: flex;
@@ -147,19 +145,6 @@ header{
 
 
 
-
-
-.myPhoto-img {
-    position: relative;
-    display: inline-block;
-}
-
-.myPhoto-img img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
 .myPhoto-img::after {
     content: "";
     position: absolute;
@@ -174,6 +159,147 @@ header{
     );
     pointer-events: none;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ****************** ABOUT ME START ****************** */
+
+.portfolioCards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 40px;
+    padding-left: 200px;
+}
+
+/* TEXT */
+.aboutText {
+    flex: 1;
+}
+
+.aboutText h2 {
+    font-size: 35px;
+    color: #050B18;
+}
+
+.aboutText h2 span {
+    color: #176B87;
+}
+
+.aboutText h3 {
+    color: #DAFFFB;
+    margin-bottom: 50px;
+}
+
+.aboutText p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* PROFILE BUTTON */
+.profileBtn {
+    display: inline-block;
+    padding: 15px 30px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 50px;
+    border: 2px solid #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+.profileBtn:hover {
+    background: #FFFFFF;
+    color: #176B87;
+    transform: translateY(-3px);
+}
+
+/* IMAGE CONTAINER */
+.aboutImage {
+    position: relative;
+    flex: 1;
+    width: 400px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+}
+
+/* STACKED IMAGES */
+.aboutImage img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 15px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* DEFAULT IMAGE */
+.aboutImage .img2 {
+    opacity: 1;
+}
+
+.aboutImage .img1 {
+    opacity: 0;
+}
+
+/* CHANGE IMAGE WHEN HOVERING OVER BUTTON */
+.portfolioCards:has(.profileBtn:hover) .img2 {
+    opacity: 0;
+}
+
+.portfolioCards:has(.profileBtn:hover) .img1 {
+    opacity: 1;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .portfolioCards {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .aboutImage {
+        width: 100%;
+        max-width: 400px;
+        height: 400px;
+    }
+}
+
+/* ****************** ABOUT ME END ****************** */
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
